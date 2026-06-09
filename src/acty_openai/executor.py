@@ -6,7 +6,7 @@ import asyncio
 import inspect
 import logging
 from enum import Enum
-from typing import Any, Awaitable, Callable, Mapping, Sequence
+from typing import Any, Callable, Mapping, Sequence
 
 from acty_core.core.types import Job, JobResult
 from acty_core.lifecycle import GroupLifecycleController
